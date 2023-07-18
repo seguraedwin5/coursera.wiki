@@ -1,1 +1,1 @@
-sidebar
+[link](/page)
